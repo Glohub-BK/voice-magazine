@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { api, curlFor, DemoError, generate, splitProfileName, type GenerateRequest, type GenerateResult } from './api';
 import type { EngineState } from './App';
 import {
-  DIRECTION_AXES, OMNIVOICE_TAGS, COSYVOICE_TAGS, RECIPES,
+  DIRECTION_AXES, OMNIVOICE_TAGS, COSYVOICE_TAGS, RECIPES, MOODS,
   applyRecipeText, directionKo, directionPhrase, insertTag, planEmotion, speedFor, tagsIn, type Direction,
 } from './emotion';
 import { EmotionMixer } from './EmotionMixer';
@@ -22,9 +22,11 @@ export function EmotionStudio({ state, voiceId, setVoiceId, onDemoGenerate }: {
   const backends = state.engines?.tts.backends ?? [];
   const activeId = state.engines?.tts.active ?? '';
   const [manual, setManual] = useState<string>('');
-  const [text, setText] = useState<string>(() => load('draft', '[laughter] 안녕하세요, 이번 호 보이스 매거진입니다. 오늘은 목소리에 표정을 입히는 방법을 알려 드릴게요.'));
+  const [text, setText] = useState<string>(() => load('draft', locale === 'ko'
+    ? '[laughter] 안녕하세요, 이번 호 보이스 매거진입니다. 오늘은 목소리에 표정을 입히는 방법을 알려 드릴게요.'
+    : 'Wait... you actually came back? I thought you were gone for good.'));
   const [dir, setDir] = useState<Direction>(() => load('direction', {}));
-  const [vector, setVector] = useState<number[]>(() => load('vector', Array(8).fill(0)));
+  const [vector, setVector] = useState<number[]>(() => load('vector', locale === 'ko' ? Array(8).fill(0) : MOODS[6].vector));
   const [intensity, setIntensity] = useState(1);
   const [alpha] = useState(0.6);
   const [speedBase, setSpeedBase] = useState(1);
