@@ -1,0 +1,11 @@
+*.tsbuildinfo
+design/raw/*.last.txt
+design/raw/*.log
+design/raw/*.started
+dist/
+docs/qa/
+docs/qa/*.wav
+generation-ledger.md
+INTERNAL.ko.md
+node_modules/
+public/pins.json

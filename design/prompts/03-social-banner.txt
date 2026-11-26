@@ -1,0 +1,11 @@
+Use the image generation tool exactly once to create ONE image, using the attached reference image for the character's identity.
+
+A wide hero banner for an open-source app called Voice Magazine (do NOT render the name). The exact same cream-white clay robot mascot from the reference (red over-ear headphones, glossy black eyes, pink blush, soft 3D clay) sits on the RIGHT third, cheerfully conducting a row of 8 small floating clay emotion orbs (joy yellow, anger red, sadness blue, fear lavender, disgust green, melancholy slate, surprise coral, calm sage) connected by a flowing burgundy sound-wave ribbon that sweeps from the left edge to the mascot.
+
+Background: deep burgundy (#a50034) to wine (#6d0f2c) gradient with subtle paper grain; the LEFT 55% must stay calm and mostly empty (only the faint ribbon) so a large title can be overlaid later.
+
+Style: premium soft 3D clay illustration, warm rim light, crisp edges, editorial magazine-cover feel.
+
+Format: landscape 1536x1024. Absolutely no text, letters, numbers, logos or watermarks.
+
+After generating, copy the generated PNG file to: design/raw/03-social-banner.png (relative to the current working directory) and reply with the absolute path of the original generated file.

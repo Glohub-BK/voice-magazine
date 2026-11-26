@@ -1,0 +1,7 @@
+Use the image generation tool exactly once to create ONE image, using the attached reference image for the character's identity.
+
+A square app icon: the exact same cream-white clay robot mascot head from the reference (big glossy black eyes, pink blush, small smile, red over-ear headphones), large and centered, slightly tilted, singing happily. A small ivory clay speech bubble containing a tiny burgundy sound-wave squiggle (no letters) floats at the upper right. Background: solid rich burgundy (#a50034) with a soft radial glow behind the head. Opaque full-bleed square, safe margins of about 10%, soft 3D clay rendering, crisp readable silhouette at small sizes.
+
+Format: 1024x1024. Absolutely no text, letters, numbers, logos or watermarks.
+
+After generating, copy the generated PNG file to: design/raw/04-app-icon.png (relative to the current working directory) and reply with the absolute path of the original generated file.

@@ -1,0 +1,42 @@
+{
+  "name": "voice-magazine",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "description": "Voice Magazine — an emotion-first studio for local voice cloning: 8-axis emotion mixer, reaction tags and a role-play board for VoiceStudio-compatible engines.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5181",
+    "build": "tsc -b && vite build",
+    "start": "node server/serve.mjs",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vite": "8.3.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Glohub-BK/voice-magazine.git"
+  },
+  "homepage": "https://glohub-bk.github.io/voice-magazine/",
+  "keywords": [
+    "tts",
+    "voice-cloning",
+    "emotion",
+    "indextts2",
+    "omnivoice",
+    "voicestudio",
+    "role-play",
+    "local-first"
+  ]
+}

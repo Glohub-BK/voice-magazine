@@ -1,0 +1,11 @@
+Use the image generation tool exactly once to create ONE image, using the attached reference image for the character's identity.
+
+Character: the exact same cream-white clay robot mascot from the reference (round head, big glossy black eyes, pink blush, small smile, red over-ear headphones). Keep its face, proportions, colors and soft 3D clay rendering faithful.
+
+Scene: the mascot as the friendly editor-in-chief of a voice magazine. It stands behind a vintage burgundy-and-brass studio microphone, one hand raised mid-speech, joyful expression. Around it float a few soft clay speech bubbles and gentle sound-wave ribbons in burgundy (#a50034), coral red (#fd312e), peach and sage green. A small stack of glossy magazines with blank covers (no text) sits on the desk.
+
+Style: premium soft 3D clay illustration, warm studio lighting, shallow depth of field, clean ivory (#f0ece4) to peach gradient background, generous empty space on the left third for a headline overlay.
+
+Format: landscape 1536x1024. Absolutely no text, letters, numbers, logos or watermarks anywhere.
+
+After generating, copy the generated PNG file to: design/raw/01-cover-hero.png (relative to the current working directory) and reply with the absolute path of the original generated file.

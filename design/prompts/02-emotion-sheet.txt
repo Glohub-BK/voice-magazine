@@ -1,0 +1,19 @@
+Use the image generation tool exactly once to create ONE image, using the attached reference image for the character's identity.
+
+Create an emotion sticker sheet of the exact same cream-white clay robot mascot from the reference (round head, big glossy black eyes, pink blush, red over-ear headphones, soft 3D clay rendering). Show ONLY the head and shoulders, 8 times, arranged in a perfectly regular grid of 4 columns x 2 rows, each mascot centered in its own equal cell with generous even padding and no overlap.
+
+Expressions, in reading order (left to right, top row then bottom row):
+1 happy (big joyful smile, sparkling eyes)
+2 angry (furrowed brows, puffed cheeks, small red steam puff)
+3 sad (teary eyes, downturned mouth, one small tear)
+4 afraid (wide eyes, trembling, small sweat drop)
+5 disgusted (scrunched face, tongue slightly out, turned away)
+6 melancholic (half-closed eyes, gentle wistful frown, tiny rain cloud)
+7 surprised (round open mouth, raised eyebrows, small sparkle)
+8 calm (closed relaxed eyes, soft content smile, tiny leaf)
+
+Each cell has a soft solid pastel circle behind the head, alternating peach (#f9e3d6), rose (#f6dfe3) and sage (#e6ebdc); overall background flat ivory (#f0ece4). Consistent lighting, scale and camera angle in every cell.
+
+Format: landscape 1536x1024. Absolutely no text, letters, numbers, labels, logos or watermarks.
+
+After generating, copy the generated PNG file to: design/raw/02-emotion-sheet.png (relative to the current working directory) and reply with the absolute path of the original generated file.
