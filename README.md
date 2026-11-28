@@ -116,7 +116,7 @@ Only clone your own voice, or voices you have explicit permission to use. Voice 
 
 ## License
 
-Voice Magazine is free software under the **GNU AGPL-3.0-only**. If you modify it and offer it to others, including over a network, you must publish your full source under the same licence. It is not affiliated with VoiceStudio or any model author. The mascot and illustrations are © ITbaeng9.
+Voice Magazine is free software under the **GNU AGPL-3.0-only**. If you modify it and offer it to others, including over a network, you must publish your full source under the same licence. It is not affiliated with VoiceStudio or any model author. The mascot and illustrations are © ITbaeng9. UI type is [Pretendard](https://github.com/orioncactus/pretendard) (SIL OFL 1.1), bundled locally, so no font CDN is contacted.
 
 ---
 
